@@ -1,0 +1,25 @@
+/* Investment Calculator Styles */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #ffffff;
+}
+.label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #333333;
+}
+.text-field {
+    -fx-font-size: 12px;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 3px;
+}
+.text-field:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2px;
+}
+.button {
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-opacity: 0.8;
+}
